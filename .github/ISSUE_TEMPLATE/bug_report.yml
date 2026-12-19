@@ -10,7 +10,7 @@ body:
     id: commit
     attributes:
       label: Commit or network
-      description: Git commit hash, or network and contract address if observed on-chain.
+      description: Git commit hash, or network and contract address if observed onchain.
       placeholder: Base mainnet 0x...
     validations:
       required: true

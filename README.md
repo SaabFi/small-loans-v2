@@ -4,7 +4,7 @@ SaabFi Small Loans V2 (BTC4Stable V2) is a Solidity lending protocol deployed on
 
 At origination, each loan locks a separate simple-interest rate averaged over the interval between pool utilization before and after borrowing. Interest accrues on outstanding principal, and borrowers can repay early in part or in full. Price movements do not trigger liquidation. After a missed payment reaches its default deadline, the default keeper can process the loan and transfer its recorded collateral to Treasury. An overdue loan continues accruing interest until full repayment or default processing.
 
-This repository mirrors the verified on-chain Solidity smart contracts. For deployed Base mainnet contract addresses, verified Basescan links, and protocol documentation, see the [SaabFi smart contract docs](https://docs.saabfi.com/smart-contracts) and [Small Loans documentation](https://docs.saabfi.com/btc4stable-small).
+This repository mirrors the verified onchain Solidity smart contracts. For deployed Base mainnet contract addresses, verified Basescan links, and protocol documentation, see the [SaabFi smart contract docs](https://docs.saabfi.com/smart-contracts) and [Small Loans documentation](https://docs.saabfi.com/btc4stable-small).
 
 ## Contract architecture
 
@@ -50,7 +50,7 @@ forge inspect contracts/src/Btc4Stable.sol:Btc4Stable storageLayout
 
 To report a suspected vulnerability privately, follow [SECURITY.md](SECURITY.md) or review the [bug bounty policy](https://docs.saabfi.com/bounty).
 
-The deployed contracts are immutable on-chain, so this repository does not accept feature pull requests. For non-security bugs in contracts or documentation, open a GitHub issue. Participation follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+The deployed contracts are immutable onchain, so this repository does not accept feature pull requests. For non-security bugs in contracts or documentation, open a GitHub issue. Participation follows the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## License
 
