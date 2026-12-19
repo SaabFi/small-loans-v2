@@ -1,7 +1,9 @@
 # Reporting a security vulnerability
 
-Email [security@saabfi.com](mailto:security@saabfi.com) to report a suspected vulnerability privately. Keep the report out of public issues and pull requests until you and SaabFi agree on a disclosure date.
+Report suspected vulnerabilities privately through [GitHub Private Vulnerability Reporting](https://github.com/SaabFi/small-loans-v2/security/advisories/new) or by email to [security@saabfi.com](mailto:security@saabfi.com). Do not report security issues in public GitHub issues, pull requests, or Discord. Keep the report private until you and SaabFi agree on a disclosure date.
 
-Identify the affected contract and commit, or the network and deployed address. Describe the observed behavior, its impact, and the evidence from your local tests. For a transaction that has already occurred, include its public transaction hash.
+Encrypt sensitive emails with the SaabFi PGP key published in the [bug bounty contact section](https://docs.saabfi.com/bounty#contact). SaabFi targets a first response within 3 business days.
 
-Bounty eligibility depends on the mainnet deployment and impact listed in the [published Small Loans policy](https://docs.saabfi.com/bounty). Check its scope before testing a contract from this repository. The policy’s [contact section](https://docs.saabfi.com/bounty#contact) publishes SaabFi’s PGP key and fingerprint for encrypting sensitive reports.
+Include the affected contract and commit, or the network and deployed address. Describe the root cause, the impact, and reproducible steps or a local Base mainnet fork proof of concept. If a transaction has already occurred, include its public transaction hash.
+
+Test only against a local Base mainnet fork or accounts you control. Do not target live mainnet user or protocol funds. Bounty scope, severity tiers, payouts, and safe harbor terms are defined in the [Small Loans bug bounty policy](https://docs.saabfi.com/bounty).
