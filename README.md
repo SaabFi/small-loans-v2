@@ -30,7 +30,7 @@ Install Git, [Bun](https://bun.sh/) `1.3.14`, and [Foundry](https://book.getfoun
 git clone https://github.com/SaabFi/small-loans-v2.git
 cd small-loans-v2
 git submodule update --init
-bun install --frozen-lockfile
+bun install --frozen-lockfile --ignore-scripts
 
 # Compile contracts and print bytecode sizes
 forge build --sizes
