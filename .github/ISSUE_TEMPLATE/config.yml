@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability report (private)
+    url: https://github.com/SaabFi/small-loans-v2/security/advisories/new
+    about: Do not open a public issue for security vulnerabilities. Follow SECURITY.md or open a private GitHub advisory.
+  - name: Bug bounty policy
+    url: https://docs.saabfi.com/bounty
+    about: Check mainnet scope, payout rules, and SaabFi PGP key details before testing.

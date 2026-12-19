@@ -1,0 +1,29 @@
+[profile.default]
+solc_version = "0.8.35"
+src = "contracts/src"
+out = "out"
+libs = ["node_modules", "lib"]
+auto_detect_remappings = false
+optimizer_runs = 500
+evm_version = "cancun"
+ast = true
+build_info = true
+extra_output = ["storageLayout"]
+
+# Pinned to the Solidity v0.8.35 style guide (style-guide.rst).
+# - line_length / tab_width / quote_style come from the spec directly.
+# - other keys pin forge fmt's current defaults so a Foundry upgrade can't drift them.
+[fmt]
+line_length = 120
+tab_width = 4
+quote_style = "double"
+bracket_spacing = false
+int_types = "long"
+multiline_func_header = "attributes_first"
+number_underscore = "preserve"
+single_line_statement_blocks = "preserve"
+wrap_comments = false
+ignore = [
+    "contracts/external/chainlink/AggregatorV3Interface.sol",
+    "contracts/libraries/TickMath.sol",
+]

@@ -1,0 +1,18 @@
+# Dependencies
+/node_modules
+
+# Foundry build artifacts and cache
+/out
+/cache
+/broadcast
+
+# Local environment files
+.env
+.env.*
+
+# macOS and editors
+.DS_Store
+.DS_Store?
+.vscode/
+.idea/
+.cursor/
