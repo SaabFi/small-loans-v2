@@ -1,6 +1,6 @@
 # SaabFi Small Loans V2
 
-SaabFi Small Loans V2 (BTC4Stable V2) is a Solidity lending protocol deployed on Base. A borrower locks cbBTC to borrow 1 to 1,000 USDC for 60 days. The initial collateral ratio defaults to 125%. The borrower prepays a non-refundable commitment fee to the Treasury Safe, defaulting to 2% of principal and configurable between 2% and 4% for new loans.
+SaabFi Small Loans V2 is a Solidity lending protocol deployed on Base. A borrower locks cbBTC to borrow 1 to 1,000 USDC for 60 days. The initial collateral ratio defaults to 125%. The borrower prepays a non-refundable commitment fee to the Treasury Safe, defaulting to 2% of principal and configurable between 2% and 4% for new loans.
 
 At origination, each loan locks a separate simple-interest rate averaged over the interval between pool utilization before and after borrowing. Interest accrues on outstanding principal, and borrowers can repay early in part or in full. Price movements do not trigger liquidation. After a missed payment reaches its default deadline, the default keeper can process the loan and transfer its recorded collateral to Treasury. An overdue loan continues accruing interest until full repayment or default processing.
 
